@@ -2,9 +2,16 @@
     "name": "1c-parser",
     "version": "1.0.0",
     "description": "Парсинг 1CClientBankExchange формата",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/smenikdov/1c-parser.git"
+    },
     "main": "./dist/index.cjs",
     "types": "./dist/index.d.cts",
     "type": "module",
+    "files": [
+        "dist"
+    ],
     "directories": {
         "test": "tests"
     },
