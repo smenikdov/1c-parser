@@ -12,7 +12,7 @@ export interface Document {
     payerAccount: string;
     payerInn?: string;
     payerKpp?: string;
-    payerCorrAccount?: string;
+    payerCorAccount?: string;
     payer?: string;
     payer1?: string;
     payer2?: string;
@@ -28,8 +28,8 @@ export interface Document {
     recipientAccount: string;
     recipientInn?: string;
     recipientKpp?: string;
-    recipientCorrAccount?: string;
-    recipientName?: string;
+    recipientCorAccount?: string;
+    recipient?: string;
     recipient1?: string;
     recipient2?: string;
     recipient3?: string;

@@ -132,7 +132,7 @@ const parser = new StatementParser({
 | `payerAccount` | `string` | `ПлательщикСчет` |
 | `payerInn` | `string?` | `ПлательщикИНН` |
 | `payerKpp` | `string?` | `ПлательщикКПП` |
-| `payerCorrAccount` | `string?` | `ПлательщикКорсчет` |
+| `payerCorAccount` | `string?` | `ПлательщикКорсчет` |
 | `payer` | `string?` | `Плательщик` |
 | `payer1`–`payer4` | `string?` | `Плательщик1`–`Плательщик4` |
 | `payerAccountNumber` | `string?` | `ПлательщикРасчСчет` |
@@ -147,8 +147,8 @@ const parser = new StatementParser({
 | `recipientAccount` | `string` | `ПолучательСчет` |
 | `recipientInn` | `string?` | `ПолучательИНН` |
 | `recipientKpp` | `string?` | `ПолучательКПП` |
-| `recipientCorrAccount` | `string?` | `ПолучательКорсчет` |
-| `recipientName` | `string?` | `Получатель` |
+| `recipientCorAccount` | `string?` | `ПолучательКорсчет` |
+| `recipient` | `string?` | `Получатель` |
 | `recipient1`–`recipient4` | `string?` | `Получатель1`–`Получатель4` |
 | `recipientAccountNumber` | `string?` | `ПолучательРасчСчет` |
 | `recipientBank1`, `recipientBank2` | `string?` | `ПолучательБанк1`, `ПолучательБанк2` |
