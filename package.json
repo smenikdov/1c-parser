@@ -1,5 +1,5 @@
 {
-    "name": "1c-parser",
+    "name": "@vdelo-dev/1c-parser",
     "version": "1.0.0",
     "description": "Парсинг 1CClientBankExchange формата",
     "repository": {

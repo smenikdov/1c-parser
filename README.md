@@ -13,14 +13,14 @@
 ## Установка
 
 ```bash
-npm install 1c-parser
+npm install @vdelo-dev/1c-parser
 ```
 
 ## Быстрый старт
 
 ```ts
 import { readFileSync } from 'node:fs';
-import { StatementParser } from '1c-parser';
+import { StatementParser } from '@vdelo-dev/1c-parser';
 
 const content = readFileSync('statement.txt', 'utf8');
 
