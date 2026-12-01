@@ -1,6 +1,6 @@
 {
     "name": "@vdelo-dev/1c-parser",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Парсинг 1CClientBankExchange формата",
     "repository": {
         "type": "git",
